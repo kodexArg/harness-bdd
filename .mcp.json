@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "markdown-vault-harness": {
+      "type": "stdio",
+      "command": "markdown-vault-mcp",
+      "args": ["serve"],
+      "env": {
+        "MARKDOWN_VAULT_MCP_SOURCE_DIR": "/srv/dev/Dev/cotton-projects/geojson-playground/docs",
+        "MARKDOWN_VAULT_MCP_READ_ONLY": "false",
+        "MARKDOWN_VAULT_MCP_INDEX_PATH": "/srv/dev/Dev/cotton-projects/geojson-playground/.mvmcp/data/index.db",
+        "MARKDOWN_VAULT_MCP_EMBEDDINGS_PATH": "/srv/dev/Dev/cotton-projects/geojson-playground/.mvmcp/data/embeddings",
+        "MARKDOWN_VAULT_MCP_STATE_PATH": "/srv/dev/Dev/cotton-projects/geojson-playground/.mvmcp/data/state.json",
+        "MARKDOWN_VAULT_MCP_EMBEDDING_PROVIDER": "fastembed",
+        "MARKDOWN_VAULT_MCP_FASTEMBED_MODEL": "BAAI/bge-small-en-v1.5",
+        "MARKDOWN_VAULT_MCP_EXCLUDE": ".obsidian/**,.vscode/**,.git/**"
+      }
+
+    }
+  }
+}
